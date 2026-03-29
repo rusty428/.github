@@ -1,0 +1,26 @@
+name: Enhancement
+description: A scoped improvement near or at implementation stage
+title: "[ENHANCEMENT] "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: What is the enhancement?
+    validations:
+      required: true
+  - type: input
+    id: spec
+    attributes:
+      label: Related spec or design doc
+      description: Link or path to the relevant design document (if any)
+    validations:
+      required: false
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance criteria
+      description: How do we know this is done?
+    validations:
+      required: true

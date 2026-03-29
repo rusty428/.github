@@ -1,0 +1,19 @@
+name: Idea
+description: A future possibility worth capturing
+title: "[IDEA] "
+labels: ["idea"]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: What is the idea?
+    validations:
+      required: true
+  - type: textarea
+    id: motivation
+    attributes:
+      label: Motivation
+      description: Why might this be worth doing?
+    validations:
+      required: true
