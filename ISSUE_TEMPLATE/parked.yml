@@ -1,0 +1,26 @@
+name: Parked
+description: Work being deferred for later
+title: "[PARKED] "
+labels: ["parked"]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: What is being parked?
+    validations:
+      required: true
+  - type: textarea
+    id: reason
+    attributes:
+      label: Reason for parking
+      description: Why is this being deferred?
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Context needed to resume
+      description: What would someone need to know to pick this up later?
+    validations:
+      required: false

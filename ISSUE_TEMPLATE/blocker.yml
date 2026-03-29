@@ -1,0 +1,29 @@
+name: Blocker
+description: Something blocking progress that needs immediate attention
+title: "[BLOCKER] "
+labels: ["blocker"]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: What is the blocker?
+    validations:
+      required: true
+  - type: textarea
+    id: impact
+    attributes:
+      label: Impact
+      description: What is blocked by this?
+    validations:
+      required: true
+  - type: dropdown
+    id: urgency
+    attributes:
+      label: Urgency
+      options:
+        - Blocking now
+        - Blocking soon
+        - Blocking eventually
+    validations:
+      required: true
